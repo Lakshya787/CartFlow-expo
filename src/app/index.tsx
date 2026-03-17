@@ -4,7 +4,7 @@ import { Image } from "expo-image";
 export default function Index() {
   return (
     <View style={styles.container}>
-      <Text>Edit src/app/index.tsx to edit this screen.</Text>
+      <Text className="text-black-400 bg-yellow-600">Edit src/app/index.tsx to edit this screen.</Text>
     </View>
   );
 }
